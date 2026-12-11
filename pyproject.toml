@@ -1,0 +1,16 @@
+[project]
+name = "analiza-zeliwa-adi"
+version = "0.1.0"
+description = "Notebook do predykcji wytrzymałości i udarności żeliwa ADI"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "ipykernel>=6.29,<7",
+    "jupyterlab>=4.2,<5",
+    "matplotlib>=3.9,<4",
+    "numpy>=2.0,<3",
+    "pandas>=2.2,<3",
+    "scikit-learn>=1.6,<2",
+]
+
+[tool.uv]
+package = false
